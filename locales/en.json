@@ -1,0 +1,137 @@
+
+{
+  "common": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "permissions": {
+    "title": "Permissions Required",
+    "subtitle": "Krishi Sakthi needs these permissions to provide you with the best farming experience",
+    "camera": {
+      "title": "Camera Access",
+      "description": "Take photos of your crops and farming activities"
+    },
+    "microphone": {
+      "title": "Microphone Access", 
+      "description": "Record voice notes and use voice commands"
+    },
+    "location": {
+      "title": "Location Access",
+      "description": "Find your farm location and provide location-based advice"
+    },
+    "storage": {
+      "title": "Storage Access",
+      "description": "Save photos and data locally on your device"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Receive important farming alerts and reminders"
+    },
+    "allowAll": "Allow All Permissions",
+    "skipForNow": "Skip for Now"
+  },
+  "auth": {
+    "welcome": "Welcome to Krishi Sakthi",
+    "subtitle": "Your smart farming companion",
+    "phoneNumber": "Phone Number",
+    "enterPhone": "Enter your phone number",
+    "name": "Full Name",
+    "enterName": "Enter your full name",
+    "sendOTP": "Send OTP",
+    "signUp": "Sign Up",
+    "login": "Login",
+    "existingUser": "Already have an account?",
+    "newUser": "New user?",
+    "otp": {
+      "title": "Enter OTP",
+      "subtitle": "We've sent a verification code to",
+      "enterOTP": "Enter OTP",
+      "verify": "Verify",
+      "resend": "Resend OTP",
+      "invalidOTP": "Invalid OTP. Please try again."
+    }
+  },
+  "landProfiling": {
+    "title": "Set Up Your Farm",
+    "subtitle": "Let's configure your farm details",
+    "location": {
+      "title": "Farm Location",
+      "detectLocation": "Detect My Location",
+      "dragPin": "Drag the pin to your exact farm location"
+    },
+    "landSize": {
+      "title": "Land Size",
+      "acres": "acres",
+      "radius": "Radius: {{radius}}m"
+    },
+    "farmData": {
+      "title": "Farm Information",
+      "soilType": "Soil Type",
+      "waterSource": "Water Source", 
+      "weather": "Weather Conditions",
+      "pestRisk": "Pest Risk Level"
+    },
+    "saveProfile": "Save Farm Profile"
+  },
+  "dashboard": {
+    "greeting": "Hello {{name}}! 👋",
+    "cropHealth": "Crop Health",
+    "soilMoisture": "Soil Moisture",
+    "waterUsage": "Water Usage",
+    "weather": "7-Day Weather",
+    "notifications": "Notifications"
+  },
+  "activity": {
+    "title": "Activity Logger",
+    "addActivity": "Add New Activity",
+    "type": "Activity Type",
+    "description": "Description",
+    "photo": "Add Photo",
+    "voice": "Add Voice Note",
+    "save": "Save Activity",
+    "timeline": "Activity Timeline",
+    "types": {
+      "sowing": "Sowing",
+      "irrigation": "Irrigation", 
+      "spraying": "Spraying",
+      "pest": "Pest Control",
+      "harvest": "Harvest",
+      "other": "Other"
+    }
+  },
+  "chatbot": {
+    "title": "Farm Assistant",
+    "placeholder": "Ask me about farming...",
+    "voiceInput": "Voice Input",
+    "send": "Send",
+    "listening": "Listening...",
+    "processing": "Processing..."
+  },
+  "profile": {
+    "title": "Profile",
+    "farmInfo": "Farm Information",
+    "personalInfo": "Personal Information",
+    "settings": "Settings",
+    "language": "Language",
+    "logout": "Logout",
+    "editProfile": "Edit Profile",
+    "landSize": "Land Size",
+    "location": "Location"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark All as Read",
+    "noNotifications": "No notifications yet"
+  }
+}
