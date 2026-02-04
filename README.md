@@ -1,53 +1,77 @@
-# Krishi Sakhi
+# Krishi Sakhi – Smart Farm Companion 🌾
 
-A React Native + Expo mobile app that helps farmers track activities, profile their land, and interact with a farming assistant chatbot. The app uses Expo Router, i18n, and local storage to provide an offline-friendly experience with mock data seeding.
+A bilingual (English/Malayalam) React Native + Expo app that helps farmers profile their land, log farm activities, receive reminders, and chat with a farming assistant. The experience is offline-friendly via local storage and seeded mock data.
 
-## Features
-- Farmer onboarding with permissions and simple OTP-style auth flow before entering the main tabs
-- Land profiling with soil, water, weather, and pest risk selectors plus mock location and radius calculation
-- Activity log for sowing, irrigation, spraying, pest, harvest, and custom tasks with photo capture and mock voice input
-- Chatbot assistant with canned responses, local history, and text-to-speech plus simulated voice-to-text input
-- Notifications and activity feed backed by AsyncStorage with mock data initialization on first run
-- Bilingual UI (English and Malayalam) powered by `react-i18next` and `i18n-js`
+## 🚀 Highlights
+- Guided onboarding: permissions and lightweight OTP-style auth before main tabs
+- AI-style assistant: chatbot with local history, TTS, and simulated voice-to-text
+- Land profiling: soil/water/weather/pest selectors, mock location, and radius estimation
+- Activity journal: sowing, irrigation, spraying, pest, harvest, and custom entries with photo capture and mock voice notes
+- Notifications feed: local reminders and activity updates sourced from mock data
+- Local-first: AsyncStorage-backed data with automatic seeding on first launch
 
-## Tech Stack
+## 🛠️ Tech Stack
 - Expo SDK 54, React Native 0.81, React 19
-- Expo Router for navigation
-- AsyncStorage for local data
-- Expo APIs: camera, image picker, notifications, haptics, speech, status bar
-- Workbox for optional web export service worker
-- TypeScript, ESLint
+- Expo Router navigation with typed routes
+- Storage: @react-native-async-storage/async-storage
+- UI & device APIs: expo-camera, expo-image-picker, expo-notifications, expo-haptics, expo-speech, react-native-gesture-handler, react-native-reanimated
+- i18n: react-i18next + i18n-js (English, Malayalam)
+- Web export: Workbox service worker scaffold for `expo export`
+- Tooling: TypeScript, ESLint
 
-## Project Structure
-- app/ — Expo Router routes (auth, permissions, tabs, land profiling, notifications)
-- components/ — shared UI (buttons, icon wrappers, list items, scroll container)
-- constants/ — theme colors
-- contexts/ — React context for widgets
-- locales/ — i18n resources (en, ml)
-- assets/ — fonts and images
+## 📂 Project Structure
+- app/ – Expo Router routes (auth, permissions, tabs, land profiling, notifications, chatbot, activity)
+- components/ – shared UI (buttons, list items, icon wrappers, scroll container)
+- constants/ – theme colors and spacing
+- contexts/ – shared state (e.g., widgets)
+- locales/ – translation resources (en, ml)
+- assets/ – fonts and images
+- public/ – web export assets (icons, HTML shell)
 
-## Getting Started
+## 📱 Core Screens
+- Auth & Permissions: OTP-style flow and required permissions gate
+- Home/Tabs: activity feed, chatbot, profile
+- Land Profiling: mock map view, soil/water/weather/pest inputs, radius calculation
+- Activity Log: typed activities with photo capture and mock voice transcription
+- Notifications: seeded reminders and updates
+
+## 🔧 Getting Started
 1) Install dependencies
 ```bash
 npm install
 ```
-2) Start the dev server (tunnel enabled for devices)
+2) Start the dev server (tunnel for devices)
 ```bash
 npm run dev
 ```
-   - Other entry points: `npm run android`, `npm run ios`, `npm run web`
-3) Open the Expo DevTools URL or scan the QR code with Expo Go.
+   Other entry points: `npm run android`, `npm run ios`, `npm run web`
+3) Open the Expo DevTools URL or scan the QR with Expo Go.
 
-## Building
-- Web export with service worker: `npm run build:web`
-- Android prebuild: `npm run build:android`
+## 🧱 Available Scripts
+- `npm run dev` – Expo dev server with tunnel
+- `npm run android` – Start on Android
+- `npm run ios` – Start on iOS
+- `npm run web` – Start web
+- `npm run build:web` – `expo export -p web` and generate service worker
+- `npm run build:android` – Run Expo prebuild for Android
+- `npm run lint` – ESLint
 
-## Linting
-```bash
-npm run lint
-```
+## 📦 Data & Mock Behavior
+- Local data lives in AsyncStorage (activities, notifications, chat history, user/profile).
+- On first launch, mock activities/notifications/chat messages seed the app if storage is empty.
+- Land profiling uses mock coordinates and simplified radius math; map display is mocked where native maps are unavailable.
 
-## Notes
-- Data is stored locally in AsyncStorage; mock activities, notifications, and chat history are seeded on first launch if empty.
-- Land profiling uses mock coordinates and a simplified radius calculation; map rendering is mocked for environments without `react-native-maps`.
-- App icon, splash, and adaptive icons are configured in `app.json`.
+## 🌐 Internationalization
+- English and Malayalam translations are stored in `locales/en.json` and `locales/ml.json` and wired via react-i18next.
+
+## 🛡️ Permissions
+- Camera for photos, media library access for image picker.
+- Location is mocked for profiling; permission prompts remain for parity with real sensors.
+
+## 🖼️ Branding & Assets
+- Icons, splash, and adaptive icons are defined in `app.json` (`expo.icon`, `splash`, `android.adaptiveIcon`, `web.favicon`).
+
+## 🧭 Roadmap Ideas
+- Replace mock maps with real `react-native-maps`
+- Wire chatbot to a hosted LLM endpoint
+- Sync activities/notifications with a backend when available
